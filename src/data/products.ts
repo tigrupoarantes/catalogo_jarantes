@@ -8,6 +8,8 @@ export interface Product {
   imageUrl?: string | null;
   isNew?: boolean;
   organizacao?: string | null;
+  /** Quadrimestre (Q1–Q4) vindo da coluna Q1 da planilha; null = fora do filtro. */
+  quadrimestre?: string | null;
   createdAt?: string;
   adminCreatedAt?: string | null;
   imageUpdatedAt?: string | null;
@@ -34,9 +36,9 @@ export const products: Product[] = [
     "brand": "01-NP LACTEOS",
     "category": "01E-CONDENSADOS INTEGRAL LATA",
     "packSize": "6",
-    "ean": "7891000004180|0402.99.00|17891000003579|true",
+    "ean": "7891000004180|0402.99.00|17891000003579|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "411201",
@@ -64,9 +66,9 @@ export const products: Product[] = [
     "brand": "01-NP LACTEOS",
     "category": "01B-TOP LACTEOS LATA E BAG",
     "packSize": "6",
-    "ean": "7891000004197|1901.90.90|17891000003586|true",
+    "ean": "7891000004197|1901.90.90|17891000003586|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "411524",
@@ -84,9 +86,9 @@ export const products: Product[] = [
     "brand": "01-NP LACTEOS",
     "category": "01B-TOP LACTEOS LATA E BAG",
     "packSize": "6",
-    "ean": "7891000004234|1806.20.00|17891000003623|true",
+    "ean": "7891000004234|1806.20.00|17891000003623|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "412234",
@@ -94,9 +96,9 @@ export const products: Product[] = [
     "brand": "02-NP CHOCOLATES",
     "category": "02A-COBERTURA REGULAR NESTLE 500G - 1KG",
     "packSize": "20",
-    "ean": "0|0|0|true",
+    "ean": "7891000010433|1806.32.10|17891000008604|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Food"
   },
   {
@@ -155,9 +157,9 @@ export const products: Product[] = [
     "brand": "04-NP SOBREMESAS",
     "category": "04A-SOBREMESAS",
     "packSize": "8",
-    "ean": "0|0|0|true",
+    "ean": "7891000010945|1806.90.00|17891000008932|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Food"
   },
   {
@@ -196,9 +198,9 @@ export const products: Product[] = [
     "brand": "02-NP CHOCOLATES",
     "category": "02D-CHOCOLATE PO",
     "packSize": "1",
-    "ean": "0|0|0|true",
+    "ean": "7891000453001|1806.10.00|7891000453001|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Food"
   },
   {
@@ -219,16 +221,6 @@ export const products: Product[] = [
     "packSize": "30",
     "ean": "7891000464908|1806.31.20|17891000046491|false",
     "imageUrl": "/uploads/produtos/414649 - CHARGE Chocolate 12(30x40g) XW.png",
-    "isNew": false
-  },
-  {
-    "code": "415013",
-    "name": "MAGGI Amaciante Car c/ Tempero 30x120gBR",
-    "brand": "MAGGI",
-    "category": "TEMPEROS FRASCO",
-    "packSize": "30",
-    "ean": "7891000502303|3507.90.49|17891000000097|false",
-    "imageUrl": "/uploads/produtos/415013 - MAGGI Amaciante Car c Tempero 30x120gBR.png",
     "isNew": false
   },
   {
@@ -257,9 +249,9 @@ export const products: Product[] = [
     "brand": "03-NP CULINARIOS",
     "category": "03C-MAGGI MOLHOS E CREMES",
     "packSize": "6",
-    "ean": "7891000532805|2104.10.11|17891000053284|true",
+    "ean": "7891000532805|2104.10.11|17891000053284|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "415385",
@@ -437,9 +429,9 @@ export const products: Product[] = [
     "brand": "COMPATIVEIS NESPRESSO",
     "category": "STARBUCKS CAPS NESPRESSO",
     "packSize": "12",
-    "ean": "8445291367272|0901.21.00|8445291369153|false",
+    "ean": "8445291367272|0901.21.00|8445291369153|true",
     "imageUrl": "/uploads/produtos/6223111 - SBUX ESPRS RST SRP 12x55g B11.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "6223311",
@@ -447,9 +439,9 @@ export const products: Product[] = [
     "brand": "COMPATIVEIS NESPRESSO",
     "category": "STARBUCKS CAPS NESPRESSO",
     "packSize": "12",
-    "ean": "8445291451193|0901.21.00|8445291452015|false",
+    "ean": "8445291451193|0901.21.00|8445291452015|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "6620911",
@@ -667,9 +659,9 @@ export const products: Product[] = [
     "brand": "02-NP CHOCOLATES",
     "category": "02G-COBERTURA REGULAR GAROTO 500G - 1KG",
     "packSize": "12",
-    "ean": "7891008085105|1806.32.10|17891008085133|true",
+    "ean": "7891008085105|1806.32.10|17891008085133|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "11322004",
@@ -747,9 +739,9 @@ export const products: Product[] = [
     "brand": "02-NP CHOCOLATES",
     "category": "02H-GANACHE",
     "packSize": "6",
-    "ean": "0|0|0|true",
+    "ean": "7891000062234|1806.20.00|7891000062241|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Food"
   },
   {
@@ -848,9 +840,9 @@ export const products: Product[] = [
     "brand": "01-NP LACTEOS",
     "category": "01C-CREMES",
     "packSize": "12",
-    "ean": "7891000027448|0401.50.21|7891000027455|true",
+    "ean": "7891000027448|0401.50.21|7891000027455|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12133134",
@@ -1598,9 +1590,9 @@ export const products: Product[] = [
     "brand": "ORAL CARE",
     "category": "DENTALIFE DOG SNACKS",
     "packSize": "7",
-    "ean": "0|0|0|true",
+    "ean": "7891000247112|2309.10.00|7891000247129|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Purina"
   },
   {
@@ -1609,9 +1601,9 @@ export const products: Product[] = [
     "brand": "ORAL CARE",
     "category": "DENTALIFE DOG SNACKS",
     "packSize": "7",
-    "ean": "0|0|0|true",
+    "ean": "7891000247198|2309.10.00|7891000247204|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Purina"
   },
   {
@@ -1620,9 +1612,9 @@ export const products: Product[] = [
     "brand": "ORAL CARE",
     "category": "DENTALIFE DOG SNACKS",
     "packSize": "7",
-    "ean": "0|0|0|true",
+    "ean": "7891000247099|2309.10.00|7891000247105|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Purina"
   },
   {
@@ -1651,9 +1643,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "PRO PLAN DOG WET POUCH",
     "packSize": "15",
-    "ean": "0|0|0|true",
+    "ean": "7891000246405|2309.10.00|7891000248355|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Purina"
   },
   {
@@ -1662,9 +1654,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "PRO PLAN DOG WET POUCH",
     "packSize": "15",
-    "ean": "0|0|0|true",
+    "ean": "7891000246382|2309.10.00|7891000248331|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Purina"
   },
   {
@@ -1673,9 +1665,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "PRO PLAN CAT WET POUCH",
     "packSize": "15",
-    "ean": "0|0|0|true",
+    "ean": "7891000246481|2309.10.00|7891000248324|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Purina"
   },
   {
@@ -1754,9 +1746,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "CALDOS TABLETE",
     "packSize": "150",
-    "ean": "0|0|0|true",
+    "ean": "7891000249871|2104.10.11|7891000249895|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Seca"
   },
   {
@@ -1835,9 +1827,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "CANDY BARS NESTLE",
     "packSize": "30",
-    "ean": "7891000251133|1704.90.10|7891000251157|true",
+    "ean": "7891000251133|1704.90.10|7891000251157|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12350533",
@@ -1855,9 +1847,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "CALDOS TABLETE",
     "packSize": "76",
-    "ean": "7891000251577|2104.10.11|17891000251574|true",
+    "ean": "7891000251577|2104.10.11|17891000251574|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12351488",
@@ -1895,9 +1887,9 @@ export const products: Product[] = [
     "brand": "02-NP CHOCOLATES",
     "category": "02B-COBERTURA REGULAR NESTLE 2KG",
     "packSize": "6",
-    "ean": "0|0|0|true",
+    "ean": "7891000251768|1806.20.00|7891000251775|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Food"
   },
   {
@@ -1981,16 +1973,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12368428",
-    "name": "PRESTIGIO ao Leite Flowpack 30x114g BR",
-    "brand": "CHOCOLATES NESTLE",
-    "category": "CANDY BARS NESTLE",
-    "packSize": "30",
-    "ean": "7891000256152|1806.31.20|7891000256169|false",
-    "imageUrl": "/uploads/produtos/12368428 - PRESTIGIO ao Leite Flowpack 30x114g BR.png",
-    "isNew": false
-  },
-  {
     "code": "12368980",
     "name": "BATON Extra Milk 32(30x16g) XW",
     "brand": "GAROTO",
@@ -2011,24 +1993,14 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12377050",
-    "name": "NUTREN SENIOR semSabor6x740gPRGrts100gBR",
-    "brand": "NHS ACTIVE NUTRITION",
-    "category": "NUTREN SENIOR LATA",
-    "packSize": "6",
-    "ean": "7891000258187|1901.90.90|7891000258194|false",
-    "imageUrl": "/uploads/produtos/12377050 - NUTREN SENIOR semSabor6x740gPRGrts100gBR.png",
-    "isNew": false
-  },
-  {
     "code": "12378082",
     "name": "DOGUITOS Bifinho Carne 20x65g BR",
     "brand": "SNACKS",
     "category": "DOGUITOS SNACKS",
     "packSize": "20",
-    "ean": "7891000623008|2309.10.00|7891000258552|false",
+    "ean": "7891000623008|2309.10.00|7891000258552|true",
     "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12378082.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12378083",
@@ -2036,9 +2008,9 @@ export const products: Product[] = [
     "brand": "SNACKS",
     "category": "DOGUITOS SNACKS",
     "packSize": "20",
-    "ean": "7891000623107|2309.10.00|7891000258569|false",
+    "ean": "7891000623107|2309.10.00|7891000258569|true",
     "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12378083.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12378133",
@@ -2056,9 +2028,9 @@ export const products: Product[] = [
     "brand": "CEREAIS FAMILIA",
     "category": "FARINHA LACTEA SACHET ATE 400G",
     "packSize": "24",
-    "ean": "0|0|0|true",
+    "ean": "7891000258910|1901.10.20|7891000258927|false",
     "imageUrl": null,
-    "isNew": true,
+    "isNew": false,
     "organizacao": "Seca"
   },
   {
@@ -2067,9 +2039,9 @@ export const products: Product[] = [
     "brand": "SNACKS",
     "category": "DOGUITOS SNACKS",
     "packSize": "20",
-    "ean": "7891000005620|2309.10.00|7891000259078|false",
+    "ean": "7891000005620|2309.10.00|7891000259078|true",
     "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12379167.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12379776",
@@ -2107,7 +2079,7 @@ export const products: Product[] = [
     "brand": "04-NP SOBREMESAS",
     "category": "04A-SOBREMESAS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000261637|1901.20.90|7891000261644|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Food"
@@ -2128,7 +2100,7 @@ export const products: Product[] = [
     "brand": "04-NP SOBREMESAS",
     "category": "04A-SOBREMESAS",
     "packSize": "8",
-    "ean": "|||false",
+    "ean": "7891000261699|1901.90.90|7891000261705|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Food"
@@ -2224,26 +2196,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12405428",
-    "name": "DOG CHOW Adlt Mini Peq Carne 15x100g BR",
-    "brand": "WET",
-    "category": "DOG CHOW WET POUCH",
-    "packSize": "15",
-    "ean": "7891000244135|2309.10.00|7891000244142|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
-    "code": "12405429",
-    "name": "DOGCHOW Adlt Mini Peq Salmao 15x100g BR",
-    "brand": "WET",
-    "category": "DOG CHOW WET POUCH",
-    "packSize": "15",
-    "ean": "7891000244722|2309.10.00|7891000244739|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
     "code": "12405432",
     "name": "DOG CHOW Adlt TdTm Frango 15x100g BR",
     "brand": "WET",
@@ -2261,16 +2213,6 @@ export const products: Product[] = [
     "packSize": "15",
     "ean": "7891000244111|2309.10.00|7891000244128|false",
     "imageUrl": null,
-    "isNew": false
-  },
-  {
-    "code": "12405472",
-    "name": "DOG CHOW Filh TdTm Carne 15x100g BR",
-    "brand": "WET",
-    "category": "DOG CHOW WET POUCH",
-    "packSize": "15",
-    "ean": "7891000244746|2309.10.00|7891000244753|false",
-    "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12405472.jpg",
     "isNew": false
   },
   {
@@ -2304,16 +2246,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12406317",
-    "name": "NINHO 3+ PBIO3 Fases Lepo 6x800g BR",
-    "brand": "NINHO FASES",
-    "category": "NINHO FASES OUTROS",
-    "packSize": "6",
-    "ean": "7891000282809|1901.90.90|7891000282816|false",
-    "imageUrl": "/uploads/produtos/12406317 - NINHO 3+ PBIO3 Fases Lepo 6x800g BR.png",
-    "isNew": false
-  },
-  {
     "code": "12406967",
     "name": "NESCAFE GOLD TorrMoidoSuaveSac 12x250gBR",
     "brand": "NESCAFE SOLUVEL + T&M",
@@ -2341,16 +2273,6 @@ export const products: Product[] = [
     "packSize": "12",
     "ean": "7891000283783|0901.21.00|7891000283790|false",
     "imageUrl": "/uploads/produtos/12406969 - NESC GOLD TorrMdoEquilibradoSac12x250gBR (1).png",
-    "isNew": false
-  },
-  {
-    "code": "12408826",
-    "name": "MOLICO LepoParcialDesn+Fibras24x260gBR",
-    "brand": "MOLICO",
-    "category": "MOLICO ESPECIAIS",
-    "packSize": "24",
-    "ean": "7891000285015|1901.90.90|7891000285022|false",
-    "imageUrl": "/uploads/produtos/12408826 - MOLICO LepoParcialDesn+Fibras24x260gBR.png",
     "isNew": false
   },
   {
@@ -2519,9 +2441,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "DEMAIS SOPAS",
     "packSize": "12",
-    "ean": "7891000304020|2104.10.11|7891000304044|true",
+    "ean": "7891000304020|2104.10.11|7891000304044|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12439442",
@@ -2594,16 +2516,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12439770",
-    "name": "MOCA LeiCond Light Desn Cxnha 27x410g BR",
-    "brand": "LEITES CULINARIOS",
-    "category": "MOCA ESPECIAIS",
-    "packSize": "27",
-    "ean": "7891000107041|0402.99.00|7891000306376|false",
-    "imageUrl": "/uploads/produtos/12439770 - MOCA LeiCond Light Desn Cxnha 27x410g BR.png",
-    "isNew": false
-  },
-  {
     "code": "12440848",
     "name": "MOCA Lei CondSemiDesn Caixinha 27x340gBR",
     "brand": "LEITES CULINARIOS",
@@ -2654,16 +2566,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12446238",
-    "name": "NUTREN SENIOR Po Sem Sabor 3(2x740g) BR",
-    "brand": "NHS ACTIVE NUTRITION",
-    "category": "NUTREN SENIOR LATA",
-    "packSize": "3",
-    "ean": "7891000311172|1901.90.90|7891000311189|false",
-    "imageUrl": "/uploads/produtos/12446238 - NUTREN SENIOR Po Sem Sabor 3(2x740g) BR.png",
-    "isNew": false
-  },
-  {
     "code": "12447487",
     "name": "SBUX Medium Pike Place RST R&G 12x250gUY",
     "brand": "NESCAFE SOLUVEL + T&M",
@@ -2689,7 +2591,7 @@ export const products: Product[] = [
     "brand": "NESCAFE SOLUVEL + T&M",
     "category": "STARBUCKS T&M",
     "packSize": "12",
-    "ean": "|||false",
+    "ean": "762111364364|0901.21.00|40762111364379|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -2755,16 +2657,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12454356",
-    "name": "SNOW FLAKESCerMat10x620gPRBPGrtsTigelaBR",
-    "brand": "CEREAIS MATINAIS",
-    "category": "SNOW 300G+",
-    "packSize": "10",
-    "ean": "7891000320341|1904.10.00|7891000320327|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
     "code": "12454380",
     "name": "MUCILON Snack Tomate 15x35g BR",
     "brand": "CEREAIS INFANTIS",
@@ -2785,23 +2677,12 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12454911",
-    "name": "PRO PLAN ReducedCalorie Med&Gde 15kg BR",
-    "brand": "SUPER PREMIUM DRY",
-    "category": "PRO PLAN DRY DOG LARGE BAGS",
-    "packSize": "1",
-    "ean": "|||false",
-    "imageUrl": null,
-    "isNew": false,
-    "organizacao": "Purina"
-  },
-  {
     "code": "12455020",
     "name": "PRO PLAN Adult Mini&Peq 7,5kg BR",
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000246030|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -2812,7 +2693,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7613287119629|2309.10.00|7613287119636|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -2823,7 +2704,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7613287119605|2309.10.00|7613287119612|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -2837,16 +2718,6 @@ export const products: Product[] = [
     "ean": "7891000325131|1806.90.00|7891000325148|false",
     "imageUrl": "/uploads/produtos/12458810 - NESTLE ESPECIALIDADES Bombons 30x251g BR.png",
     "isNew": false
-  },
-  {
-    "code": "12458949",
-    "name": "GAROTO CaixaBombonsSortidos30x250g N1 BR",
-    "brand": "GAROTO",
-    "category": "CAIXAS GAROTO",
-    "packSize": "30",
-    "ean": "7891008116632|1806.90.00|17891008116646|true",
-    "imageUrl": null,
-    "isNew": true
   },
   {
     "code": "12460205",
@@ -2934,9 +2805,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "ONE DOG WET POUCH",
     "packSize": "15",
-    "ean": "7891000332344|2309.10.00|7891000332931|false",
+    "ean": "7891000332344|2309.10.00|7891000332931|true",
     "imageUrl": "/uploads/produtos/12468794.jpg",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12468803",
@@ -2964,9 +2835,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "ONE CAT WET POUCH",
     "packSize": "15",
-    "ean": "7891000332467|2309.10.00|7891000332979|false",
+    "ean": "7891000332467|2309.10.00|7891000332979|true",
     "imageUrl": "/uploads/produtos/12468817.jpg",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12468818",
@@ -2994,7 +2865,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PPVD DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000333785|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3090,16 +2961,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12479830",
-    "name": "MOCA Doce de Leite 8x1,01kg NPro BR",
-    "brand": "01-NP LACTEOS",
-    "category": "01A-TOP LACTEOS MANGA",
-    "packSize": "8",
-    "ean": "7891000339350|1901.90.20|17891000339364|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
     "code": "12479850",
     "name": "NESCAU Cookie Choc Gotas Duo 52x60g BR",
     "brand": "BISCOITOS",
@@ -3155,7 +3016,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000248027|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3166,7 +3027,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000248010|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3177,7 +3038,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000247983|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3188,7 +3049,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000351024|2309.10.00|7891000351031|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3199,7 +3060,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000248003|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3210,7 +3071,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "CAT CHOW WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000240205|2309.10.00|7891000001431|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3221,7 +3082,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "CAT CHOW WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000244074|2309.10.00|7891000001424|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3232,7 +3093,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "CAT CHOW WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000113066|2309.10.00|7891000001400|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3243,7 +3104,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "CAT CHOW WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000244036|2309.10.00|7891000001394|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3254,7 +3115,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "CAT CHOW WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000244012|2309.10.00|7891000001387|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3395,7 +3256,7 @@ export const products: Product[] = [
     "brand": "BEBIDAS POS",
     "category": "NESQUIK",
     "packSize": "24",
-    "ean": "|||false",
+    "ean": "7891000347942|2106.90.10|17891000347956|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -3406,7 +3267,7 @@ export const products: Product[] = [
     "brand": "02-NP CHOCOLATES",
     "category": "02E-PASTAS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000349212|2106.90.90|17891000349233|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Food"
@@ -3417,7 +3278,7 @@ export const products: Product[] = [
     "brand": "LEITES DE CRESCIMENTO",
     "category": "NESLAC SUPREME",
     "packSize": "6",
-    "ean": "7891000119976|1901.10.10|7891000119983|false",
+    "ean": "7891000119976|1901.90.90|7891000119983|false",
     "imageUrl": "/uploads/produtos/12494821.png",
     "isNew": false
   },
@@ -3672,22 +3533,12 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12520011",
-    "name": "FRISKIES Filhotes Frango 10x1kg N1 BR",
-    "brand": "PREMIUM DRY CAT",
-    "category": "FRISKIES DRY SMALL BAGS",
-    "packSize": "10",
-    "ean": "7891000077276|2309.10.00|7891000244807|false",
-    "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12520011.png",
-    "isNew": false
-  },
-  {
     "code": "12520104",
     "name": "NESTLE Choc Po Solu 50% NPro 9x1,01kg BR",
     "brand": "02-NP CHOCOLATES",
     "category": "02D-CHOCOLATE PO",
     "packSize": "9",
-    "ean": "|||false",
+    "ean": "7891000364512|1806.10.00|17891000364526|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Food"
@@ -3708,7 +3559,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "FRISKIES DRY LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000009192|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -3769,7 +3620,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "FRISKIES DRY LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000114575|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -3800,7 +3651,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000365397|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -3901,7 +3752,7 @@ export const products: Product[] = [
     "brand": "01-NP LACTEOS",
     "category": "01A-TOP LACTEOS MANGA",
     "packSize": "8",
-    "ean": "|||false",
+    "ean": "7891000366868|1901.90.90|17891000366872|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Food"
@@ -3914,16 +3765,6 @@ export const products: Product[] = [
     "packSize": "30",
     "ean": "7891008124583|1806.31.20|17891008124603|false",
     "imageUrl": null,
-    "isNew": false
-  },
-  {
-    "code": "12525293",
-    "name": "FANCY FEAST Petit Filet Carne 15x85gN1BR",
-    "brand": "WET",
-    "category": "FANCY FEAST WET POUCH",
-    "packSize": "15",
-    "ean": "7891000296073|2309.10.00|7891000296080|false",
-    "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12525293.jpg",
     "isNew": false
   },
   {
@@ -3942,7 +3783,7 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "SOPAO",
     "packSize": "24",
-    "ean": "|||false",
+    "ean": "7891000368268|2104.10.11|17891000368272|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -3968,36 +3809,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12526286",
-    "name": "FANCY FEAST Cass Atum e Salmao15x85gN1XI",
-    "brand": "WET",
-    "category": "FANCY FEAST WET POUCH",
-    "packSize": "15",
-    "ean": "7891000296196|2309.10.00|17891000368357|false",
-    "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12526286.png",
-    "isNew": false
-  },
-  {
-    "code": "12526301",
-    "name": "FANCY FEAST Goulash Atum 15x85g N1 XI",
-    "brand": "WET",
-    "category": "FANCY FEAST WET POUCH",
-    "packSize": "15",
-    "ean": "7891000295717|2309.10.00|17891000368432|false",
-    "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12526301.png",
-    "isNew": false
-  },
-  {
-    "code": "12526303",
-    "name": "FANCY FEAST Goulash Peru 15x85g N1 XI",
-    "brand": "WET",
-    "category": "FANCY FEAST WET POUCH",
-    "packSize": "15",
-    "ean": "7891000295991|2309.10.00|17891000368470|false",
-    "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12526303.png",
-    "isNew": false
-  },
-  {
     "code": "12526304",
     "name": "CLASSIC Chocolate Mamgo 4(16x80g) BR",
     "brand": "CHOCOLATES NESTLE",
@@ -4018,16 +3829,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12526310",
-    "name": "FANCY FEAST Petit Filet Salmao15x85gN1XI",
-    "brand": "WET",
-    "category": "FANCY FEAST WET POUCH",
-    "packSize": "15",
-    "ean": "7891000296158|2309.10.00|17891000368517|false",
-    "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12526310.png",
-    "isNew": false
-  },
-  {
     "code": "12526311",
     "name": "GAROTO Tab ChocLei CajuPas 4(16x80g) XW",
     "brand": "GAROTO",
@@ -4045,16 +3846,6 @@ export const products: Product[] = [
     "packSize": "16",
     "ean": "7891000368626|1704.90.10|17891000368654|false",
     "imageUrl": "/uploads/produtos/12526320 - GALAK Chocolate 4(16x80g) BR.png",
-    "isNew": false
-  },
-  {
-    "code": "12526404",
-    "name": "FANCY FEAST Demi Glace Frango 15x85gN1XI",
-    "brand": "WET",
-    "category": "FANCY FEAST WET POUCH",
-    "packSize": "15",
-    "ean": "7891000295793|2309.10.00|17891000368692|false",
-    "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12526404.png",
     "isNew": false
   },
   {
@@ -4163,7 +3954,7 @@ export const products: Product[] = [
     "brand": "02-NP CHOCOLATES",
     "category": "02E-PASTAS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000369463|1806.90.00|17891000369484|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Food"
@@ -4304,7 +4095,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PPVD DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "8445290539045|2309.10.00|8445290539052|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4315,7 +4106,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PPVD DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "8445290538062|2309.10.00|8445290538079|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4326,7 +4117,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PPVD DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "8445290538093|2309.10.00|8445290538093|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4337,7 +4128,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PPVD DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "8445290538055|2309.10.00|8445290538055|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4348,7 +4139,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PPVD DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "8445290539038|2309.10.00|8445290539038|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4399,7 +4190,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PPVD CAT SMALL BAGS",
     "packSize": "8",
-    "ean": "|||false",
+    "ean": "8445290567925|2309.10.00|8445290567932|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4410,7 +4201,7 @@ export const products: Product[] = [
     "brand": "LEITES DE CRESCIMENTO",
     "category": "NESLAC COMFOR",
     "packSize": "6",
-    "ean": "7891000309711|2106.90.90|7891000309704|false",
+    "ean": "7891000309711|1901.90.90|7891000309704|false",
     "imageUrl": "/uploads/produtos/12537280 - NESLAC Zero Lactose 6x700g N1 BR.png",
     "isNew": false
   },
@@ -4420,7 +4211,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PPVD CAT LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "8445290569554|2309.10.00|8445290569554|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4431,20 +4222,10 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PPVD CAT SMALL BAGS",
     "packSize": "8",
-    "ean": "|||false",
+    "ean": "8445290570116|2309.10.00|8445290570123|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
-  },
-  {
-    "code": "12537601",
-    "name": "FANCY FEAST Demi Glace Carne 15x85g N2XI",
-    "brand": "WET",
-    "category": "FANCY FEAST WET POUCH",
-    "packSize": "15",
-    "ean": "7891000295830|2309.10.00|17891000374587|false",
-    "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12537601.png",
-    "isNew": false
   },
   {
     "code": "12538266",
@@ -4462,7 +4243,7 @@ export const products: Product[] = [
     "brand": "LEITES DE CRESCIMENTO",
     "category": "NESLAC COMFOR",
     "packSize": "6",
-    "ean": "7891000106099|1901.10.10|7891000106105|false",
+    "ean": "7891000106099|1901.90.90|7891000106105|false",
     "imageUrl": null,
     "isNew": false
   },
@@ -4472,7 +4253,7 @@ export const products: Product[] = [
     "brand": "FORMULAS INFANTIS",
     "category": "FAMILIA NAN SUPREME",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7613034968364|2106.90.90|7613034968371|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -4738,22 +4519,12 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12552456",
-    "name": "NDG Origem Organico 10Caps 6x80g BR",
-    "brand": "SISTEMA DOLCE GUSTO",
-    "category": "DEMAIS CAFES",
-    "packSize": "6",
-    "ean": "7891000452127|0901.21.00|7891000523896|false",
-    "imageUrl": "/uploads/produtos/12552456 - NDG Origem Organico 10Caps 6x80g BR.jpg",
-    "isNew": false
-  },
-  {
     "code": "12552618",
     "name": "NDG Cafe Caseiro Inso 10Caps 6x90g BR",
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "DEMAIS CAFES",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000586549|0901.21.00|7891000196151|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -4764,7 +4535,7 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "DEMAIS BEBIDAS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000803370|2101.12.00|17891000379445|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -4795,7 +4566,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000379882|2309.10.00|17891000379896|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4806,7 +4577,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000379929|2309.10.00|17891000379933|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4817,7 +4588,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY SMALL BAGS",
     "packSize": "10",
-    "ean": "|||false",
+    "ean": "7891000380666|2309.10.00|17891000380670|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4828,7 +4599,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY SMALL BAGS",
     "packSize": "10",
-    "ean": "|||false",
+    "ean": "7891000380611|2309.10.00|17891000380625|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4839,7 +4610,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000380499|2309.10.00|17891000380502|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4850,7 +4621,7 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY CAT",
     "category": "CAT CHOW DRY SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000380536|2309.10.00|17891000380540|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -4941,9 +4712,9 @@ export const products: Product[] = [
     "brand": "NESCAFE SOLUVEL + T&M",
     "category": "NESCAFE 40G",
     "packSize": "24",
-    "ean": "7891000383421|2101.12.00|17891000383435|false",
+    "ean": "7891000383421|2101.12.00|17891000383435|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12562153",
@@ -5196,36 +4967,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12581433",
-    "name": "MUCILON Mini Biscuits Leite 8(7x30g) BR",
-    "brand": "CEREAIS INFANTIS",
-    "category": "MUCILON SNACKS",
-    "packSize": "7",
-    "ean": "7891000395134|1905.31.00|17891000395155|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
-    "code": "12581434",
-    "name": "MUCILON Mini Biscuits Maisena 8(7x30g)BR",
-    "brand": "CEREAIS INFANTIS",
-    "category": "MUCILON SNACKS",
-    "packSize": "7",
-    "ean": "7891000395233|1905.31.00|17891000395254|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
-    "code": "12581445",
-    "name": "MUCILON Mini Biscuits Banana 8(7x30g) BR",
-    "brand": "CEREAIS INFANTIS",
-    "category": "MUCILON SNACKS",
-    "packSize": "7",
-    "ean": "7891000395189|1905.31.00|17891000395209|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
     "code": "12581664",
     "name": "PRESTIGIO Pasta NPro 6x1,01kg BR",
     "brand": "02-NP CHOCOLATES",
@@ -5301,7 +5042,7 @@ export const products: Product[] = [
     "brand": "07-NP SOLUCOES",
     "category": "07D-ACESSORIOS NESCAFE",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000395813|4823.20.99||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Bebidas"
@@ -5372,9 +5113,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS PLENOS DOCES TOSTINES",
     "packSize": "54",
-    "ean": "7891000397961|1905.31.00|17891000397975|false",
+    "ean": "7891000397961|1905.31.00|17891000397975|true",
     "imageUrl": "/uploads/produtos/12586084 - TOSTINES Biscoito Especiarias 54x150g BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12586515",
@@ -5422,9 +5163,9 @@ export const products: Product[] = [
     "brand": "LEITES DE CRESCIMENTO",
     "category": "NESTONUTRI",
     "packSize": "12",
-    "ean": "7891000400210|1901.10.90|17891000400217|false",
+    "ean": "7891000400210|1901.10.90|17891000400217|true",
     "imageUrl": "/uploads/produtos/12589907 - NESTONUTRI 1+ FI 12x800g BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12590487",
@@ -5517,24 +5258,14 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12592351",
-    "name": "DOG CHOW BiscoitosFrg MedGde 16x500gN1BR",
-    "brand": "SNACKS",
-    "category": "DOG CHOW BISCUITS SNACKS",
-    "packSize": "16",
-    "ean": "7891000403037|2309.90.30|17891000403034|false",
-    "imageUrl": "/uploads/produtos/12592351.jpg",
-    "isNew": false
-  },
-  {
     "code": "12592352",
     "name": "DOGCHOW BiscoitosFrg MiniPeq 16x500gN1BR",
     "brand": "SNACKS",
     "category": "DOG CHOW BISCUITS SNACKS",
     "packSize": "16",
-    "ean": "7891000403075|2309.90.30|17891000403072|true",
+    "ean": "7891000403075|2309.90.30|17891000403072|false",
     "imageUrl": "/uploads/produtos/12592352.png",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12592353",
@@ -5562,7 +5293,7 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "BEBIDAS CHOCOS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000403587|1806.90.00EX01|17891000403584|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -5583,9 +5314,9 @@ export const products: Product[] = [
     "brand": "NHS ACTIVE NUTRITION",
     "category": "NUTREN PROTEIN RTD",
     "packSize": "24",
-    "ean": "7891000405079|2202.99.00EX01|17891000405076|false",
+    "ean": "7891000405079|2202.99.00EX01|17891000405076|true",
     "imageUrl": "/uploads/produtos/12595377 - NUTREN Protein 15g RTD Choc 4(6x260ml)BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12595468",
@@ -5613,7 +5344,7 @@ export const products: Product[] = [
     "brand": "07-NP SOLUCOES",
     "category": "07A-CAFE GRAO NESCAFE",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000405598|0901.21.00|17891000405595|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Bebidas"
@@ -5734,9 +5465,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "JUMBOS NESTLE",
     "packSize": "16",
-    "ean": "7891000410707|1806.32.10|17891000410704|false",
+    "ean": "7891000410707|1806.32.10|17891000410704|true",
     "imageUrl": "/uploads/produtos/12602527 - ALPINO Chocolate 4(16x80g) BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12603778",
@@ -5744,20 +5475,10 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "DEMAIS CAFES",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000411568|0901.21.00|17891000411565|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
-  },
-  {
-    "code": "12604954",
-    "name": "NESTLE ChocoCookiesRechPeanut 40x100g BR",
-    "brand": "BISCOITOS",
-    "category": "BISCOITOS CHOCOCOOKIES",
-    "packSize": "40",
-    "ean": "7891000412503|1905.31.00|17891000412500|true",
-    "imageUrl": "/uploads/produtos/12604954 - NESTLE ChocoCookiesRechPeanut 40x100g BR.png",
-    "isNew": true
   },
   {
     "code": "12604964",
@@ -5765,9 +5486,9 @@ export const products: Product[] = [
     "brand": "BEBIDAS POS",
     "category": "NESCAU LATA 350G",
     "packSize": "36",
-    "ean": "7891000412855|1806.90.00EX01|17891000412852|true",
+    "ean": "7891000412855|1806.90.00EX01|17891000412852|false",
     "imageUrl": "/uploads/produtos/12604964 - NESCAU Achoc Po Cilindrico 36x350g BR.png",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12606771",
@@ -5775,9 +5496,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS PLENOS DOCES TOSTINES",
     "packSize": "48",
-    "ean": "7891000413579|1905.31.00|17891000413576|false",
+    "ean": "7891000413579|1905.31.00|17891000413576|true",
     "imageUrl": "/uploads/produtos/12606771 - TOSTINES Leite Maltado 48x160g N1 BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12607311",
@@ -5805,7 +5526,7 @@ export const products: Product[] = [
     "brand": "07-NP SOLUCOES",
     "category": "07H-CAPPUCCINO NESCAFE",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000414767|1901.90.90|17891000414764|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Bebidas"
@@ -5916,9 +5637,9 @@ export const products: Product[] = [
     "brand": "RTD ADULTOS",
     "category": "RTD ADULTOS PROTEINADOS",
     "packSize": "24",
-    "ean": "7891000417348|2202.99.00EX01|17891000417345|false",
+    "ean": "7891000417348|2202.99.00EX01|17891000417345|true",
     "imageUrl": "/uploads/produtos/12610745 - NESCAFE CAPPU ProEnergy Canl4(6x270ml)BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12610767",
@@ -5926,9 +5647,9 @@ export const products: Product[] = [
     "brand": "RTD ADULTOS",
     "category": "RTD ADULTOS PROTEINADOS",
     "packSize": "24",
-    "ean": "7891000417331|2202.99.00EX01|17891000417338|false",
+    "ean": "7891000417331|2202.99.00EX01|17891000417338|true",
     "imageUrl": "/uploads/produtos/12610767 - NESCAFE CAPPU ClasProEnergy 4(6x270ml)BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12610829",
@@ -5936,9 +5657,9 @@ export const products: Product[] = [
     "brand": "RTD ADULTOS",
     "category": "RTD ADULTOS PROTEINADOS",
     "packSize": "24",
-    "ean": "7891000417409|2202.99.00EX01|17891000417406|false",
+    "ean": "7891000417409|2202.99.00EX01|17891000417406|true",
     "imageUrl": "/uploads/produtos/12610829 - NESCAFE ProEnergy Chocno 4(6x270ml) BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12611191",
@@ -5956,9 +5677,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "TEMPEROS GRANULADO SACHET",
     "packSize": "48",
-    "ean": "7891000418277|2103.90.21|17891000418274|false",
+    "ean": "7891000418277|2103.90.21|17891000418274|true",
     "imageUrl": "/uploads/produtos/12611501 - MAGGI Tempr Grnul p Frango 48(10x5g) BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12611512",
@@ -5966,9 +5687,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "TEMPEROS GRANULADO SACHET",
     "packSize": "48",
-    "ean": "7891000418284|2103.90.21|17891000418281|false",
+    "ean": "7891000418284|2103.90.21|17891000418281|true",
     "imageUrl": "/uploads/produtos/12611512 - MAGGI Tempr Grnl p Carne 48(10x5g) BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12611545",
@@ -5979,16 +5700,6 @@ export const products: Product[] = [
     "ean": "7891000418307|1806.20.00|17891000418304|false",
     "imageUrl": null,
     "isNew": false
-  },
-  {
-    "code": "12611772",
-    "name": "KITKAT+SNF CerMat 12(210+230)g PRBpak BR",
-    "brand": "CEREAIS MATINAIS",
-    "category": "KIT KAT",
-    "packSize": "12",
-    "ean": "7891000418376|1904.10.00|17891000418373|true",
-    "imageUrl": "/uploads/produtos/12611772 - KITKAT+SNF CerMat 12(210+230)g PRBpak BR.png",
-    "isNew": true
   },
   {
     "code": "12611997",
@@ -6016,7 +5727,7 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "DEMAIS CAFES",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000418659|0901.21.00|17891000418656|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -6037,9 +5748,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "TEMPEROS GRANULADO SACHET",
     "packSize": "48",
-    "ean": "7891000419601|2103.90.21|17891000419608|false",
+    "ean": "7891000419601|2103.90.21|17891000419608|true",
     "imageUrl": "/uploads/produtos/12612574 - MAGGI Tempr Grnl p Legumes 48(10x5g) BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12613072",
@@ -6117,9 +5828,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "TEMPEROS FRASCO",
     "packSize": "30",
-    "ean": "7891000502303|3507.90.49|17891000502300|true",
+    "ean": "7891000502303|3507.90.49|17891000502300|false",
     "imageUrl": "/uploads/produtos/12613349 - MAGGI Amaciante Car cTempero30x120gN1BR.png",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12613366",
@@ -6137,9 +5848,9 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "DEMAIS CAFES",
     "packSize": "6",
-    "ean": "7891000420782|0901.21.00|17891000420789|true",
+    "ean": "7891000420782|0901.21.00|17891000420789|false",
     "imageUrl": "/uploads/produtos/12613375 - NDG Gold Espresso Intsd6 10Caps 6x60g BR.png",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12613380",
@@ -6147,9 +5858,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "TEMPEROS FRASCO",
     "packSize": "30",
-    "ean": "7891000502204|2103.90.21|17891000502201|true",
+    "ean": "7891000502204|2103.90.21|17891000502201|false",
     "imageUrl": "/uploads/produtos/12613380 - MAGGI GRIL Tempero 30x120g BR.jpg",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12613546",
@@ -6157,9 +5868,9 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY DOG",
     "category": "DOG CHOW DRY LARGE BAGS",
     "packSize": "1",
-    "ean": "7891000116715|2309.10.00||true",
+    "ean": "7891000116715|2309.10.00||false",
     "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12613546.jpg",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12613548",
@@ -6197,9 +5908,9 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY DOG",
     "category": "DOG CHOW DRY LARGE BAGS",
     "packSize": "1",
-    "ean": "7891000350973|2309.10.00||true",
+    "ean": "7891000350973|2309.10.00||false",
     "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12613570.png",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12613573",
@@ -6277,7 +5988,7 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "BEBIDAS CHOCOS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000423523|1806.90.00EX01|17891000423520|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -6288,7 +5999,7 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "DEMAIS BEBIDAS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000423707|2101.12.00|17891000423704|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -6301,16 +6012,6 @@ export const products: Product[] = [
     "packSize": "192",
     "ean": "7891000423806|1904.10.00|17891000423803|false",
     "imageUrl": "/uploads/produtos/12615709 - KIT KAT Cereal Mat Sachet 12(16x25g) BR (3).png",
-    "isNew": false
-  },
-  {
-    "code": "12615841",
-    "name": "MAGGI Caldo Picanha Tablete 100x114g BR",
-    "brand": "MAGGI",
-    "category": "CALDOS TABLETE",
-    "packSize": "100",
-    "ean": "7891000424254|2104.10.11|17891000424251|false",
-    "imageUrl": "/uploads/produtos/12615841 - MAGGI Caldo Picanha Tablete 100x114g BR.png",
     "isNew": false
   },
   {
@@ -6329,9 +6030,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "DOG CHOW WET POUCH",
     "packSize": "15",
-    "ean": "7891000424896|2309.10.00|17891000424893|false",
+    "ean": "7891000424896|2309.10.00|17891000424893|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12616033",
@@ -6339,9 +6040,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "DOG CHOW WET POUCH",
     "packSize": "15",
-    "ean": "7891000424957|2309.10.00|17891000424954|false",
+    "ean": "7891000424957|2309.10.00|17891000424954|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12616034",
@@ -6349,7 +6050,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "DOG CHOW WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000424971|2309.10.00|17891000424978|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -6360,9 +6061,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "DOG CHOW WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000424940|2309.10.00|17891000424947|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -6393,16 +6094,6 @@ export const products: Product[] = [
     "packSize": "24",
     "ean": "7891000425657|1904.20.00|17891000425654|false",
     "imageUrl": "/uploads/produtos/12616589 - NESTLE Aveia Proteinada 24x160g BR.png",
-    "isNew": false
-  },
-  {
-    "code": "12616626",
-    "name": "NESC Chapada Torr Mdo Sachet 12x250g BR",
-    "brand": "NESCAFE SOLUVEL + T&M",
-    "category": "TORRADO E MOIDO PREMIUM",
-    "packSize": "12",
-    "ean": "7891000425626|0901.21.00|17891000425623|false",
-    "imageUrl": "/uploads/produtos/12616626 - NESC Chapada Torr Mdo Sachet 12x250g BR.png",
     "isNew": false
   },
   {
@@ -6451,7 +6142,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "FANCY FEAST WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000426791|2309.10.00|17891000426798|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -6462,7 +6153,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "FANCY FEAST WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000426807|2309.10.00|17891000426804|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -6503,9 +6194,9 @@ export const products: Product[] = [
     "brand": "LEITES CULINARIOS",
     "category": "SPREADS",
     "packSize": "12",
-    "ean": "7891000432143|1806.90.00|17891000432140|false",
+    "ean": "7891000432143|1806.90.00|17891000432140|true",
     "imageUrl": "/uploads/produtos/12618976 - KIT KAT Rech&Cob Chocolate 12x330g BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12620119",
@@ -6563,7 +6254,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "FANCY FEAST WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000295915|2309.10.00|17891000368319|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -6614,9 +6305,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "KIT KAT 4 FINGERS",
     "packSize": "24",
-    "ean": "7891000433843|1905.32.00|17891000433840|false",
+    "ean": "7891000433843|1905.32.00|17891000433840|true",
     "imageUrl": "/uploads/produtos/12623003 - KIT KAT 4Fngr Churros 4(24x41,5g) BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12623506",
@@ -6634,9 +6325,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "FRISKIES WET POUCH",
     "packSize": "15",
-    "ean": "7891000434352|2309.10.00|17891000434359|false",
+    "ean": "7891000434352|2309.10.00|17891000434359|true",
     "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12623520.jpeg",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12623819",
@@ -6644,9 +6335,9 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "FRISKIES WET POUCH",
     "packSize": "15",
-    "ean": "7891000434611|2309.10.00|17891000434618|false",
+    "ean": "7891000434611|2309.10.00|17891000434618|true",
     "imageUrl": "https://bzdpgsfmbbhpqbyugrmg.supabase.co/storage/v1/object/public/product-images/12623819.jpeg",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12624035",
@@ -6724,9 +6415,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "JUMBOS RECHEADOS NESTLE",
     "packSize": "14",
-    "ean": "7891000435458|1806.31.10|17891000435455|false",
+    "ean": "7891000435458|1806.31.10|17891000435455|true",
     "imageUrl": "/uploads/produtos/12624593 - PRESTIGIO Tablete Recheado 4(14x90g) BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12624628",
@@ -6744,9 +6435,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS PLENOS DOCES TOSTINES",
     "packSize": "54",
-    "ean": "7891000436110|1905.31.00|17891000436117|false",
+    "ean": "7891000436110|1905.31.00|17891000436117|true",
     "imageUrl": "/uploads/produtos/12625382 - TOSTINES Bisc Espec Gengibre 54x150g BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12625733",
@@ -6759,34 +6450,14 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12627332",
-    "name": "NUTRENPrtn15g PpbBaun4(6x260ml)PRLMPMBR",
-    "brand": "NHS ACTIVE NUTRITION",
-    "category": "NUTREN PROTEIN RTD",
-    "packSize": "4",
-    "ean": "7891000437810|2202.99.00|17891000437817|true",
-    "imageUrl": "/uploads/produtos/12627332 - NUTRENPrtn15g PpbBaun4(6x260ml)PRLMPMBR.png",
-    "isNew": true
-  },
-  {
-    "code": "12627341",
-    "name": "NUTRENPrtn15g PpbChoc4(6x260ml)PRLMPMBR",
-    "brand": "NHS ACTIVE NUTRITION",
-    "category": "NUTREN PROTEIN RTD",
-    "packSize": "4",
-    "ean": "7891000437759|2202.99.00EX01|17891000437756|false",
-    "imageUrl": "/uploads/produtos/12627341 - NUTRENPrtn15g PpbChoc4(6x260ml)PRLMPMBR.png",
-    "isNew": false
-  },
-  {
     "code": "12627358",
     "name": "TALENTO CstnCajuParaAmendoim 8(15x75g)BR",
     "brand": "GAROTO",
     "category": "JUMBOS TALENTO",
     "packSize": "15",
-    "ean": "7891000392805|1806.32.10|17891000392826|true",
+    "ean": "7891000392805|1806.32.10|17891000392826|false",
     "imageUrl": "/uploads/produtos/12627358 - TALENTO CstnCajuParaAmendoim 8(15x75g)BR.png",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12627469",
@@ -6814,7 +6485,7 @@ export const products: Product[] = [
     "brand": "ORAL CARE",
     "category": "DENTALIFE DOG SNACKS",
     "packSize": "12",
-    "ean": "|||false",
+    "ean": "7891000247495|2309.10.00|17891000247492|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -6825,9 +6496,9 @@ export const products: Product[] = [
     "brand": "NINHO FASES",
     "category": "NINHO FASES",
     "packSize": "6",
-    "ean": "7891000062661|1901.10.90|17891000062668|false",
+    "ean": "7891000062661|1901.10.90|17891000062668|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12628857",
@@ -6835,9 +6506,9 @@ export const products: Product[] = [
     "brand": "NHS ACTIVE NUTRITION",
     "category": "NUTREN PROTEIN RTD",
     "packSize": "24",
-    "ean": "7891000440483|2202.99.00EX01|17891000440480|false",
+    "ean": "7891000440483|2202.99.00EX01|17891000440480|true",
     "imageUrl": "/uploads/produtos/12628857 - NUTREN Prtn15gRTDChocoWafer 4(6x260ml)BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12629594",
@@ -6860,16 +6531,6 @@ export const products: Product[] = [
     "isNew": false
   },
   {
-    "code": "12629983",
-    "name": "MUCILON Arroz Lata Lito 18x400g N1 BR",
-    "brand": "CEREAIS INFANTIS",
-    "category": "MUCILON TRAD LATA",
-    "packSize": "18",
-    "ean": "7891000011287|1901.10.30|17891000011284|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
     "code": "12630217",
     "name": "GAROTO Chocopretzel ao Leite 40x80g BR",
     "brand": "BISCOITOS",
@@ -6885,9 +6546,9 @@ export const products: Product[] = [
     "brand": "CEREAIS INFANTIS",
     "category": "MUCILON ZERO",
     "packSize": "9",
-    "ean": "|||false",
+    "ean": "7891000442005|1901.10.30|17891000442002|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -6896,7 +6557,7 @@ export const products: Product[] = [
     "brand": "CEREAIS INFANTIS",
     "category": "MUCILON SACHET 360G",
     "packSize": "9",
-    "ean": "|||false",
+    "ean": "7891000442104|1901.10.30|17891000442101|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -6907,9 +6568,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "JUMBOS RECHEADOS NESTLE",
     "packSize": "14",
-    "ean": "7891000442265|1806.31.10|17891000442262|false",
+    "ean": "7891000442265|1806.31.10|17891000442262|true",
     "imageUrl": "/uploads/produtos/12631039 - CHARGE Tablete Recheado 4(14x90g) BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12655014",
@@ -6937,9 +6598,9 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY DOG",
     "category": "DOG CHOW DRY SMALL BAGS",
     "packSize": "8",
-    "ean": "7891000442845|2309.10.00|17891000442842|true",
+    "ean": "7891000442845|2309.10.00|17891000442842|false",
     "imageUrl": "/uploads/produtos/12655184.jpeg",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12664895",
@@ -6947,9 +6608,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "KIT KAT 2 FINGERS",
     "packSize": "10",
-    "ean": "7891000443071|1905.32.00|17891000443078|true",
+    "ean": "7891000443071|1905.32.00|17891000443078|false",
     "imageUrl": "/uploads/produtos/12664895 - KITKAT 2Fngr Leite Bag 10x417,6gPRLMPMBR.png",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12799262",
@@ -6957,9 +6618,9 @@ export const products: Product[] = [
     "brand": "NHS ACTIVE NUTRITION",
     "category": "NUTREN ACTIVE",
     "packSize": "12",
-    "ean": "7891000443422|1901.90.90|17891000443429|true",
+    "ean": "7891000443422|1901.90.90|17891000443429|false",
     "imageUrl": "/uploads/produtos/12799262 - NUTREN ACTIVE Baun 12x400g PRL400P340gBR.png",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "12804629",
@@ -6997,7 +6658,7 @@ export const products: Product[] = [
     "brand": "NINHO",
     "category": "NINHO ZERO LACTOSE",
     "packSize": "12",
-    "ean": "|||false",
+    "ean": "7891000444764|1901.10.10|17891000444761|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -7008,9 +6669,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "KIT KAT 4 FINGERS",
     "packSize": "24",
-    "ean": "7891000445020|1905.32.00|17891000445027|false",
+    "ean": "7891000445020|1905.32.00|17891000445027|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "12997472",
@@ -7028,7 +6689,7 @@ export const products: Product[] = [
     "brand": "07-NP SOLUCOES",
     "category": "07D-ACESSORIOS NESCAFE",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000445327|6911.10.10||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Bebidas"
@@ -7039,9 +6700,9 @@ export const products: Product[] = [
     "brand": "NINHO FASES",
     "category": "NINHO FASES",
     "packSize": "24",
-    "ean": "7891000001080|1901.10.90|17891000001087|false",
+    "ean": "7891000001080|1901.10.90|17891000001087|true",
     "imageUrl": "/uploads/produtos/13069775 - NINHO 1+ PBIO1 Fases Lepo 24x400g N5 BR.jpg",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13129259",
@@ -7059,7 +6720,7 @@ export const products: Product[] = [
     "brand": "07-NP SOLUCOES",
     "category": "07D-ACESSORIOS NESCAFE",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000445808|6911.10.10||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Bebidas"
@@ -7080,9 +6741,9 @@ export const products: Product[] = [
     "brand": "RTD ADULTOS",
     "category": "RTD ADULTOS PROTEINADOS",
     "packSize": "24",
-    "ean": "7891000446799|2202.99.00EX01|17891000446796|false",
+    "ean": "7891000446799|2202.99.00EX01|17891000446796|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13383314",
@@ -7090,9 +6751,9 @@ export const products: Product[] = [
     "brand": "CEREAIS MATINAIS",
     "category": "NESCAU ATE 300G",
     "packSize": "20",
-    "ean": "7891000447277|1904.10.00|17891000447274|false",
+    "ean": "7891000447277|1904.10.00|17891000447274|true",
     "imageUrl": "/uploads/produtos/13383314.jpg",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13389250",
@@ -7100,18 +6761,8 @@ export const products: Product[] = [
     "brand": "RTD KIDS",
     "category": "RTD KIDS ESPECIAIS",
     "packSize": "27",
-    "ean": "7891000447345|2202.99.00|17891000447342|false",
+    "ean": "7891000447345|2202.99.00|17891000447342|true",
     "imageUrl": null,
-    "isNew": false
-  },
-  {
-    "code": "13389256",
-    "name": "NESTLE Chocotrio aoLeite ST 4(12x90g) BR",
-    "brand": "CHOCOLATES NESTLE",
-    "category": "CHOCOTRIO NESTLE",
-    "packSize": "12",
-    "ean": "7891000377543|1806.31.10|17891000377571|true",
-    "imageUrl": "/uploads/produtos/13389256 - NESTLE Chocotrio aoLeite ST 4(12x90g) BR (1).png",
     "isNew": true
   },
   {
@@ -7180,9 +6831,9 @@ export const products: Product[] = [
     "brand": "CEREAIS MATINAIS",
     "category": "NESCAU ATE 300G",
     "packSize": "20",
-    "ean": "7891000449486|1904.10.00|17891000449483|false",
+    "ean": "7891000449486|1904.10.00|17891000449483|true",
     "imageUrl": "/uploads/produtos/13463462.jpg",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13466600",
@@ -7190,59 +6841,9 @@ export const products: Product[] = [
     "brand": "NESCAFE SOLUVEL + T&M",
     "category": "DEMAIS NESCAFE",
     "packSize": "24",
-    "ean": "7891000449608|2101.11.10|17891000449605|false",
+    "ean": "7891000449608|2101.11.10|17891000449605|true",
     "imageUrl": "/uploads/produtos/13466600.jpg",
-    "isNew": false
-  },
-  {
-    "code": "13522060",
-    "name": "BONO Biscoito Recheado Mrg 66x90g N1 BR",
-    "brand": "BISCOITOS",
-    "category": "BISCOITOS RECHEADO BONO",
-    "packSize": "66",
-    "ean": "7891000376959|1905.31.00|17891000376734|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
-    "code": "13522061",
-    "name": "BONO Biscoito Recheado Choc 66x90g N1 BR",
-    "brand": "BISCOITOS",
-    "category": "BISCOITOS RECHEADOS BONO",
-    "packSize": "66",
-    "ean": "7891000376843|1905.31.00|17891000376857|false",
-    "imageUrl": "/uploads/produtos/13522061 - BONO Biscoito Recheado Choc 66x90g N1 BR.png",
-    "isNew": false
-  },
-  {
-    "code": "13522062",
-    "name": "BONO Biscoito Recheado Ddl 66x90g N1 BR",
-    "brand": "BISCOITOS",
-    "category": "BISCOITOS RECHEADO BONO",
-    "packSize": "66",
-    "ean": "7891000376928|1905.31.00|17891000376932|false",
-    "imageUrl": null,
-    "isNew": false
-  },
-  {
-    "code": "13528301",
-    "name": "NEGRESCO Biscoito Rech Mrg 66x90g N1 BR",
-    "brand": "BISCOITOS",
-    "category": "BISCOITOS RECHEADOS NEGRESCO",
-    "packSize": "66",
-    "ean": "7891000376805|1905.31.00|17891000376819|true",
-    "imageUrl": "/uploads/produtos/13528301 - NEGRESCO Biscoito Rech Mrg 66x90g N1 BR.png",
     "isNew": true
-  },
-  {
-    "code": "13528866",
-    "name": "NEGRESCO Bisc Rech Choc 66x90g N1 BR",
-    "brand": "BISCOITOS",
-    "category": "BISCOITOS RECHEADOS NEGRESCO",
-    "packSize": "66",
-    "ean": "7891000377130|1905.31.00|17891000377144|false",
-    "imageUrl": "/uploads/produtos/13528866 - NEGRESCO Bisc Rech Choc 66x90g N1 BR.png",
-    "isNew": false
   },
   {
     "code": "13528867",
@@ -7270,9 +6871,9 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "DEMAIS BEBIDAS",
     "packSize": "6",
-    "ean": "7891000451106|2101.12.00|17891000451103|false",
+    "ean": "7891000451106|2101.12.00|17891000451103|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13574122",
@@ -7280,7 +6881,7 @@ export const products: Product[] = [
     "brand": "MOLICO",
     "category": "MOLICO ESPECIAIS",
     "packSize": "24",
-    "ean": "|||false",
+    "ean": "7891000451489|1901.90.90|17891000451486|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -7291,9 +6892,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS RECHEADOS NEGRESCO",
     "packSize": "66",
-    "ean": "7891000451656|1905.31.00|17891000451653|false",
+    "ean": "7891000451656|1905.31.00|17891000451653|true",
     "imageUrl": "/uploads/produtos/13597100 - NEGRES Nevado Recheado Baun 66x90g BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13597926",
@@ -7301,9 +6902,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS RECHEADOS NEGRESCO",
     "packSize": "66",
-    "ean": "7891000451786|1905.31.00|17891000451783|false",
+    "ean": "7891000451786|1905.31.00|17891000451783|true",
     "imageUrl": "/uploads/produtos/13597926 - NEGRES Nevado Recheado Morango 66x90g BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13612736",
@@ -7311,9 +6912,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS RECHEADOS BONO",
     "packSize": "60",
-    "ean": "7891000452158|1905.31.00|17891000452155|false",
+    "ean": "7891000452158|1905.31.00|17891000452155|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13612737",
@@ -7321,9 +6922,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS RECHEADOS BONO",
     "packSize": "60",
-    "ean": "7891000452165|1905.31.00|17891000452162|false",
+    "ean": "7891000452165|1905.31.00|17891000452162|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13680781",
@@ -7331,9 +6932,9 @@ export const products: Product[] = [
     "brand": "NHS ACTIVE NUTRITION",
     "category": "NUTREN PROTEIN RTD",
     "packSize": "24",
-    "ean": "7891000452912|2202.99.00EX01|17891000452919|false",
+    "ean": "7891000452912|2202.99.00EX01|17891000452919|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13680782",
@@ -7351,9 +6952,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS RECHEADOS OUTROS",
     "packSize": "70",
-    "ean": "7891000453407|1905.31.00|17891000453404|false",
+    "ean": "7891000453407|1905.31.00|17891000453404|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13720753",
@@ -7461,9 +7062,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "CANDY BARS NESTLE",
     "packSize": "30",
-    "ean": "7891000454589|1806.31.20|17891000454586|false",
+    "ean": "7891000454589|1806.31.20|17891000454586|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13799711",
@@ -7471,9 +7072,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "TEMPEROS FRASCO",
     "packSize": "30",
-    "ean": "7891000454695|2103.90.21|17891000454692|false",
+    "ean": "7891000454695|2103.90.21|17891000454692|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13800870",
@@ -7501,7 +7102,7 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "TEMPERA E EMPANA",
     "packSize": "108",
-    "ean": "|||false",
+    "ean": "7891000455319|1901.90.90|17891000455316|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -7552,9 +7153,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "JUMBOS NESTLE",
     "packSize": "16",
-    "ean": "7891000455708|1704.90.10|17891000455705|true",
+    "ean": "7891000455708|1704.90.10|17891000455705|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "13850440",
@@ -7572,9 +7173,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "JUMBOS RECHEADOS NESTLE",
     "packSize": "14",
-    "ean": "7891000455951|1806.31.10|17891000455958|false",
+    "ean": "7891000455951|1806.31.10|17891000455958|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13882992",
@@ -7582,9 +7183,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "MASSAS",
     "packSize": "108",
-    "ean": "7891000456217|1902.30.00|17891000456214|false",
+    "ean": "7891000456217|1902.30.00|17891000456214|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13882993",
@@ -7592,9 +7193,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "MASSAS",
     "packSize": "108",
-    "ean": "7891000456200|1902.30.00|17891000456207|false",
+    "ean": "7891000456200|1902.30.00|17891000456207|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13882994",
@@ -7602,9 +7203,9 @@ export const products: Product[] = [
     "brand": "MAGGI",
     "category": "MASSAS",
     "packSize": "108",
-    "ean": "7891000456224|1902.30.00|17891000456221|false",
+    "ean": "7891000456224|1902.30.00|17891000456221|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13921392",
@@ -7612,9 +7213,9 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "BEBIDAS CHOCOS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000456880|1806.90.00EX01|17891000456887|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -7623,9 +7224,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS CHOCOBISCUIT",
     "packSize": "30",
-    "ean": "7891000456941|1905.31.00|17891000456948|false",
+    "ean": "7891000456941|1905.31.00|17891000456948|true",
     "imageUrl": "/uploads/produtos/13926876 - NEST Chocobiscuit Choc Branco 30x78g BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13945245",
@@ -7633,9 +7234,9 @@ export const products: Product[] = [
     "brand": "GAROTO",
     "category": "CAIXAS GAROTO",
     "packSize": "30",
-    "ean": "7891000457092|1806.90.00|17891000457099|false",
+    "ean": "7891000457092|1806.90.00|17891000457099|true",
     "imageUrl": "/uploads/produtos/13945245 - GRT Bombons Sortidos Caixa 30x220g BR.png",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "13970140",
@@ -7665,9 +7266,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS RECHEADOS PASSATEMPO",
     "packSize": "70",
-    "ean": "7891000457368|1905.31.00|17891000457365|true",
+    "ean": "7891000457368|1905.31.00|17891000457365|false",
     "imageUrl": "/uploads/produtos/13982513 - PSTMP Bisc Rech Choc 70x130g PR10%GrtsBR.png",
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "13991250",
@@ -7675,9 +7276,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "CAIXAS NESTLE",
     "packSize": "30",
-    "ean": "7891000457467|1806.90.00|17891000457464|false",
+    "ean": "7891000457467|1806.90.00|17891000457464|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "14024359",
@@ -7685,9 +7286,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "KIT KAT 4 FINGERS",
     "packSize": "24",
-    "ean": "7891000457641|1905.32.00|17891000457648|false",
+    "ean": "7891000457641|1905.32.00|17891000457648|true",
     "imageUrl": "/uploads/produtos/14024359.jpg",
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "14076839",
@@ -7695,7 +7296,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "11",
-    "ean": "|||false",
+    "ean": "7891000458518|2309.10.00|17891000458515|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7706,7 +7307,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458495|2309.10.00|17891000458492|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7717,7 +7318,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "11",
-    "ean": "|||false",
+    "ean": "7891000458501|2309.10.00|17891000458508|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7728,7 +7329,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "11",
-    "ean": "|||false",
+    "ean": "7891000458525|2309.10.00|17891000458522|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7739,7 +7340,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458549|2309.10.00|17891000458546|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7750,7 +7351,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458556|2309.10.00|17891000458553|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7761,7 +7362,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458587|2309.10.00|17891000458584|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7772,7 +7373,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458594|2309.10.00|17891000458591|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7783,7 +7384,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458846|2309.10.00|17891000458843|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7794,7 +7395,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458839|2309.10.00|17891000458836|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7805,7 +7406,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458822|2309.10.00|17891000458829|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7816,7 +7417,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458815|2309.10.00|17891000458812|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7827,7 +7428,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000458648|2309.10.00|17891000458645|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7838,7 +7439,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000458570|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7849,7 +7450,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000458563|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7860,7 +7461,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000458686|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7871,7 +7472,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000458723|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7882,7 +7483,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000458778|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7893,7 +7494,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "11",
-    "ean": "|||false",
+    "ean": "7891000458921|2309.10.00|17891000458928|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7904,9 +7505,9 @@ export const products: Product[] = [
     "brand": "GAROTO",
     "category": "JUMBOS RECHEADOS GAROTO",
     "packSize": "14",
-    "ean": "7891000459041|1806.31.10|17891000459048|false",
+    "ean": "7891000459041|1806.31.10|17891000459048|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "14106626",
@@ -7924,7 +7525,7 @@ export const products: Product[] = [
     "brand": "NINHO",
     "category": "NINHO INTEGRAL SACHET",
     "packSize": "12",
-    "ean": "|||false",
+    "ean": "7891000460498|0402.21.10|17891000460495|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -7935,9 +7536,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "TABLETES NESTLE",
     "packSize": "20",
-    "ean": "7891000460221|1704.90.10|17891000460228|true",
+    "ean": "7891000460221|1704.90.10|17891000460228|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "14123616",
@@ -7955,7 +7556,7 @@ export const products: Product[] = [
     "brand": "NINHO",
     "category": "NINHO INSTANTANEO SACHET",
     "packSize": "12",
-    "ean": "|||false",
+    "ean": "7891000460467|0402.21.10|17891000460464|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -7976,7 +7577,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000460832|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7987,7 +7588,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000460771|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -7998,7 +7599,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000460801|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8009,7 +7610,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000460740|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8020,7 +7621,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000460863|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8031,7 +7632,7 @@ export const products: Product[] = [
     "brand": "WET",
     "category": "FANCY FEAST WET POUCH",
     "packSize": "15",
-    "ean": "|||false",
+    "ean": "7891000295830|2309.10.00|17891000374587|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8042,7 +7643,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000461006|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8053,7 +7654,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000461419|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8064,7 +7665,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000461440|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8075,7 +7676,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000461471|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8086,7 +7687,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000461501|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8097,7 +7698,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG LARGE BAGS",
     "packSize": "1",
-    "ean": "|||false",
+    "ean": "7891000461563|2309.10.00||false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8118,7 +7719,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000464328|2309.10.00|17891000464325|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8129,7 +7730,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000464366|2309.10.00|17891000464363|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8140,7 +7741,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "6",
-    "ean": "|||false",
+    "ean": "7891000464335|2309.10.00|17891000464332|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8151,7 +7752,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "11",
-    "ean": "|||false",
+    "ean": "7891000464380|2309.10.00|17891000464387|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8162,7 +7763,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "11",
-    "ean": "|||false",
+    "ean": "7891000464410|2309.10.00|17891000464417|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8173,7 +7774,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "11",
-    "ean": "|||false",
+    "ean": "7891000464403|2309.10.00|17891000464400|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8184,7 +7785,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY DOG SMALL BAGS",
     "packSize": "11",
-    "ean": "|||false",
+    "ean": "7891000464434|2309.10.00|17891000464431|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8195,9 +7796,9 @@ export const products: Product[] = [
     "brand": "CEREAIS MATINAIS",
     "category": "SNOW ATE 300G",
     "packSize": "20",
-    "ean": "|||false",
+    "ean": "7891000465189|1904.10.00|17891000465186|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -8206,7 +7807,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000465172|2309.10.00|17891000465179|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8217,7 +7818,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000465127|2309.10.00|17891000465124|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8228,7 +7829,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000465141|2309.10.00|17891000465148|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8239,7 +7840,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000465165|2309.10.00|17891000465162|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8250,7 +7851,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000465134|2309.10.00|17891000465131|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8261,7 +7862,7 @@ export const products: Product[] = [
     "brand": "SUPER PREMIUM DRY",
     "category": "PRO PLAN DRY CAT SMALL BAGS",
     "packSize": "5",
-    "ean": "|||false",
+    "ean": "7891000465158|2309.10.00|17891000465155|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Purina"
@@ -8292,9 +7893,9 @@ export const products: Product[] = [
     "brand": "NHS ACTIVE NUTRITION",
     "category": "NUTREN PROTEIN RTD",
     "packSize": "24",
-    "ean": "7891000465783|2202.99.00|17891000465780|true",
+    "ean": "7891000465783|2202.99.00|17891000465780|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "14377098",
@@ -8302,7 +7903,7 @@ export const products: Product[] = [
     "brand": "NHS ACTIVE NUTRITION",
     "category": "NUTREN SENIOR LATA",
     "packSize": "24",
-    "ean": "|||false",
+    "ean": "7891000465899|1901.90.90|17891000465896|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -8313,7 +7914,7 @@ export const products: Product[] = [
     "brand": "NHS ACTIVE NUTRITION",
     "category": "NUTREN SENIOR LATA",
     "packSize": "24",
-    "ean": "|||false",
+    "ean": "7891000465882|1901.90.90|17891000465889|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -8324,9 +7925,9 @@ export const products: Product[] = [
     "brand": "NHS ACTIVE NUTRITION",
     "category": "NUTREN SENIOR LATA",
     "packSize": "6",
-    "ean": "7891000465981|1901.90.90|17891000465988|true",
+    "ean": "7891000465981|1901.90.90|17891000465988|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "14476614",
@@ -8344,9 +7945,9 @@ export const products: Product[] = [
     "brand": "CEREAIS MATINAIS",
     "category": "SNOW ATE 300G",
     "packSize": "24",
-    "ean": "|||false",
+    "ean": "7891000466834|1904.10.00|17891000466831|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -8355,7 +7956,7 @@ export const products: Product[] = [
     "brand": "RTD KIDS",
     "category": "RTD KIDS ESPECIAIS",
     "packSize": "27",
-    "ean": "|||false",
+    "ean": "7891000467664|2202.99.00|17891000467661|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -8366,7 +7967,7 @@ export const products: Product[] = [
     "brand": "RTD KIDS",
     "category": "RTD KIDS ESPECIAIS",
     "packSize": "27",
-    "ean": "|||false",
+    "ean": "7891000467688|2202.99.00|17891000467685|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -8377,9 +7978,9 @@ export const products: Product[] = [
     "brand": "SISTEMA DOLCE GUSTO",
     "category": "DEMAIS BEBIDAS",
     "packSize": "6",
-    "ean": "7891000469132|2101.12.00|17891000469139|false",
+    "ean": "7891000469132|2101.12.00|17891000469139|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "14506131",
@@ -8387,9 +7988,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS RECHEADOS PASSATEMPO",
     "packSize": "66",
-    "ean": "7891000469156|1905.31.00|17891000469153|false",
+    "ean": "7891000469156|1905.31.00|17891000469153|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "14506284",
@@ -8397,9 +7998,9 @@ export const products: Product[] = [
     "brand": "06-NP STANDARD",
     "category": "06A-INGREDIENTE ACHOCOLATADO",
     "packSize": "4",
-    "ean": "|||false",
+    "ean": "7891000469392|1806.90.00|17891000469399|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -8408,9 +8009,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS RECHEADOS PASSATEMPO",
     "packSize": "66",
-    "ean": "7891000469552|1905.31.00|17891000469559|false",
+    "ean": "7891000469552|1905.31.00|17891000469559|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "14506353",
@@ -8418,9 +8019,9 @@ export const products: Product[] = [
     "brand": "BISCOITOS",
     "category": "BISCOITOS RECHEADOS PASSATEMPO",
     "packSize": "66",
-    "ean": "7891000469545|1905.31.00|17891000469542|false",
+    "ean": "7891000469545|1905.31.00|17891000469542|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "14507345",
@@ -8428,7 +8029,7 @@ export const products: Product[] = [
     "brand": "CEREAIS INFANTIS",
     "category": "MUCININHO",
     "packSize": "24",
-    "ean": "|||false",
+    "ean": "7891000470237|1901.10.30|17891000470234|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -8439,9 +8040,9 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY DOG",
     "category": "DOG CHOW DRY SMALL BAGS",
     "packSize": "7",
-    "ean": "|||false",
+    "ean": "7891000470220|2309.10.00|17891000470227|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -8450,9 +8051,9 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY DOG",
     "category": "DOG CHOW DRY SMALL BAGS",
     "packSize": "8",
-    "ean": "|||false",
+    "ean": "7891000470244|2309.10.00|17891000470241|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -8461,9 +8062,9 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY DOG",
     "category": "DOG CHOW DRY SMALL BAGS",
     "packSize": "7",
-    "ean": "|||false",
+    "ean": "7891000470183|2309.10.00|17891000470180|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -8472,9 +8073,9 @@ export const products: Product[] = [
     "brand": "PREMIUM DRY DOG",
     "category": "DOG CHOW DRY SMALL BAGS",
     "packSize": "8",
-    "ean": "|||false",
+    "ean": "7891000470190|2309.10.00|17891000470197|true",
     "imageUrl": null,
-    "isNew": false,
+    "isNew": true,
     "organizacao": "Seca"
   },
   {
@@ -8483,7 +8084,7 @@ export const products: Product[] = [
     "brand": "CEREAIS INFANTIS",
     "category": "MUCININHO",
     "packSize": "9",
-    "ean": "|||false",
+    "ean": "7891000470251|1901.10.30|17891000470258|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -8494,7 +8095,7 @@ export const products: Product[] = [
     "brand": "07-NP SOLUCOES",
     "category": "07D-ACESSORIOS NESCAFE",
     "packSize": "25",
-    "ean": "|||false",
+    "ean": "7891000470619|4823.69.00|17891000470616|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Bebidas"
@@ -8505,9 +8106,9 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "CAIXAS NESTLE",
     "packSize": "30",
-    "ean": "7891000474990|1806.90.00|17891000474997|true",
+    "ean": "7891000474990|1806.90.00|17891000474997|false",
     "imageUrl": null,
-    "isNew": true
+    "isNew": false
   },
   {
     "code": "14512779",
@@ -8515,7 +8116,7 @@ export const products: Product[] = [
     "brand": "CEREAIS MATINAIS",
     "category": "KIT KAT",
     "packSize": "24",
-    "ean": "|||false",
+    "ean": "7891000475751|1904.10.00|17891000475758|false",
     "imageUrl": null,
     "isNew": false,
     "organizacao": "Seca"
@@ -8526,7 +8127,7 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "CANDY BARS NESTLE",
     "packSize": "12",
-    "ean": "7891000476444|0|17891000476441|true",
+    "ean": "7891000476444|1806.31.20|17891000476441|true",
     "imageUrl": null,
     "isNew": true
   },
@@ -8536,7 +8137,7 @@ export const products: Product[] = [
     "brand": "GAROTO",
     "category": "CANDY BARS GAROTO",
     "packSize": "12",
-    "ean": "7891000476475|0|17891000476472|true",
+    "ean": "7891000476475|1806.31.20|17891000476472|true",
     "imageUrl": null,
     "isNew": true
   },
@@ -8546,9 +8147,9 @@ export const products: Product[] = [
     "brand": "GAROTO",
     "category": "CANDY BARS GAROTO",
     "packSize": "12",
-    "ean": "7891000477274|0|17891000477271|false",
+    "ean": "7891000477274|1806.31.20|17891000477271|true",
     "imageUrl": null,
-    "isNew": false
+    "isNew": true
   },
   {
     "code": "14513974",
@@ -8556,7 +8157,7 @@ export const products: Product[] = [
     "brand": "GAROTO",
     "category": "CANDY BARS GAROTO",
     "packSize": "12",
-    "ean": "7891000477366|0|17891000477363|true",
+    "ean": "7891000477366|1806.31.20|17891000477363|true",
     "imageUrl": null,
     "isNew": true
   },
@@ -8566,7 +8167,517 @@ export const products: Product[] = [
     "brand": "CHOCOLATES NESTLE",
     "category": "CANDY BARS NESTLE",
     "packSize": "12",
-    "ean": "7891000477410|0|17891000477417|true",
+    "ean": "7891000477410|1806.31.20|17891000477417|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513788",
+    "name": "ONE Microbioma Eql Gato Filh Frg 7,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE CAT BAGS",
+    "packSize": "1",
+    "ean": "7891000476765|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513789",
+    "name": "ONE NaturalSense Adlt MdGd Frg Slm12kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE DOG BAGS",
+    "packSize": "1",
+    "ean": "7891000476796|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513818",
+    "name": "ONE NaturalSenseGatCastrd FrgSlm 7,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE CAT BAGS",
+    "packSize": "1",
+    "ean": "7891000476581|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513819",
+    "name": "ONE NaturalSense GatoFilh FrgCar 7,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE CAT BAGS",
+    "packSize": "1",
+    "ean": "7891000476611|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513824",
+    "name": "ONE Plus UrinaryGatCastrd FrgSlm7,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE CAT BAGS",
+    "packSize": "1",
+    "ean": "7891000476673|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513825",
+    "name": "ONE Plus NutrcProtv GatCastrd Frg7,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE CAT BAGS",
+    "packSize": "1",
+    "ean": "7891000476703|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513826",
+    "name": "ONE NaturalSenseAdltMdGd Frg Car12kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE DOG BAGS",
+    "packSize": "1",
+    "ean": "7891000476826|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513827",
+    "name": "ONE NaturalSense AdMnPq Frg Car 7,5kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE DOG BAGS",
+    "packSize": "1",
+    "ean": "7891000476857|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513832",
+    "name": "ONE MicrobiomaEql GatoAdlt Frg 7,5kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE CAT BAGS",
+    "packSize": "1",
+    "ean": "7891000476734|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513840",
+    "name": "ONEPlusSistemaIndoorGatoCastrdSlm7,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE CAT BAGS",
+    "packSize": "1",
+    "ean": "7891000476642|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513882",
+    "name": "ONE MicrobiomaEqlFilhSaudTdTmFrg 12kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE DOG BAGS",
+    "packSize": "1",
+    "ean": "7891000476963|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513888",
+    "name": "ONEPlus Artc SaudAdlt TdTm Frg12kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG LARGE BAGS",
+    "packSize": "1",
+    "ean": "7891000477052|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513922",
+    "name": "ONE NaturalSense GatCastrd FrgCar7,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE CAT BAGS",
+    "packSize": "1",
+    "ean": "7891000476888|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513925",
+    "name": "ONE NaturalSenseFilhTdTm Frg Car 12kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE DOG BAGS",
+    "packSize": "1",
+    "ean": "7891000477144|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513926",
+    "name": "ONE MicrobiomaEql AdMnPq Frg 7,5kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE DOG BAGS",
+    "packSize": "1",
+    "ean": "7891000477175|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513929",
+    "name": "ONE NaturalSense AdMnPq Frg Slm 7,5kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE DOG BAGS",
+    "packSize": "1",
+    "ean": "7891000477328|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513932",
+    "name": "ONE MicrobiomaEql AdltMdGd Frg 12kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY LARGE DOG BAGS",
+    "packSize": "1",
+    "ean": "7891000476994|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513933",
+    "name": "ONEPlus DgtSaud AdltTdTmFrgSlm 12kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG LARGE BAGS",
+    "packSize": "1",
+    "ean": "7891000477083|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513934",
+    "name": "ONEPlusHipoalergenicoAdltTdTm Slm12kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG LARGE BAGS",
+    "packSize": "1",
+    "ean": "7891000477113|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14513943",
+    "name": "ONEPlusNutrProativaAdltTdTm Frg 12kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG LARGE BAGS",
+    "packSize": "1",
+    "ean": "7891000477021|2309.10.00||true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519587",
+    "name": "ONE Core MicrobiomaEql Filh Frg 8x1kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480618|2309.10.00|17891000480615|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519597",
+    "name": "ONECore MicrobiomaEql GatoAdltFrg8x1kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480588|2309.10.00|17891000480585|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519618",
+    "name": "ONECoreMicrbmEqlCaoAdltMnPeqFrg8x1kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480649|2309.10.00|17891000480646|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519621",
+    "name": "ONENaturalSenseCaoAdltFrgCarMnPeq8x1kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480557|2309.10.00|17891000480554|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519622",
+    "name": "ONENaturalSenseCaoAdltMnPeq8x1kgFrgSlmBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480670|2309.10.00|17891000480677|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519624",
+    "name": "ONE Natural Sense GtFilh FrgCar 8x1kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480724|2309.10.00|17891000480721|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519625",
+    "name": "ONENaturalSenseCastrdGtAdltFrgSlm8x1kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480755|2309.10.00|17891000480752|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519627",
+    "name": "ONEPlusTratUrCastrdGtAdltFrgSlm8x1kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480854|2309.10.00|17891000480851|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519641",
+    "name": "ONENaturalSenseCastrdGtAdltFrgCar8x1kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480786|2309.10.00|17891000480783|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519654",
+    "name": "ONEPlusSistemaIntCastrdGtAdltSlm8x1kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480823|2309.10.00|17891000480820|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519663",
+    "name": "ONEPlusNutrProtvCastrdGtAdltFrg8x1kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "8",
+    "ean": "7891000480892|2309.10.00|17891000480899|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519947",
+    "name": "ONECoreMicrbmEqlCaoFilhTdTmFrg5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000480984|2309.10.00|17891000480981|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519949",
+    "name": "ONENatSenseCaoFilhTdTmFrgCar5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481233|2309.10.00|17891000481230|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14519981",
+    "name": "ONECoreMicrbmEqlCaoAdltMdGdFrg5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000480953|2309.10.00|17891000480950|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520005",
+    "name": "ONEPlusNutrProtvCaoAdltTdTmFrg5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481172|2309.10.00|17891000481179|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520045",
+    "name": "ONECore MicrbmEql CaoAdMnPq Frg5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481028|2309.10.00|17891000481025|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520055",
+    "name": "ONENatSenseCaoAdltMdGdFrgCar5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481080|2309.10.00|17891000481087|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520056",
+    "name": "ONENatSenseCaoAdltMnPeqFrgCar5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481110|2309.10.00|17891000481117|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520057",
+    "name": "ONENatSenseCaoAdltMnPeqFrgSlm5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481141|2309.10.00|17891000481148|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520058",
+    "name": "ONEPlusHACaoAdltTdTmSlm5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481264|2309.10.00|17891000481261|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520060",
+    "name": "ONENatSenseCaoAdltMdGdFrgSlm5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481059|2309.10.00|17891000481056|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520062",
+    "name": "ONEPlusArtcSaudCaoAdltTdTmFrg5x2,5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481332|2309.10.00|17891000481339|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520070",
+    "name": "ONE+DgtSaudCaoAdltTdTmFrgClm5x2.5kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY DOG SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481295|2309.10.00|17891000481292|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520157",
+    "name": "ONENaturalSenseCastrdGtAdltFrgSlm5x3kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481387|2309.10.00|17891000481384|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520158",
+    "name": "ONEPlusTratUrCastrdGatAdltFrgSlm5x3kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481523|2309.10.00|17891000481520|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520175",
+    "name": "ONENaturalSenseCastrdGtAdltFrgCar5x3kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481424|2309.10.00|17891000481421|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520176",
+    "name": "ONEPlusNutrProtvCastrdGtAdltFrg5x3kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481554|2309.10.00|17891000481551|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520184",
+    "name": "ONEPlusSistemaIntCastrdGtAdltSlm5x3kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481493|2309.10.00|17891000481490|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520185",
+    "name": "ONECoreMicrobiomaEqlGtFilhFrg5x3kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481592|2309.10.00|17891000481599|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520217",
+    "name": "ONE Natural Sense GtFilh Frg Car 5x3kgBR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481462|2309.10.00|17891000481469|true",
+    "imageUrl": null,
+    "isNew": true
+  },
+  {
+    "code": "14520236",
+    "name": "ONECore MicrbmEql GatoAdlt Frg 5x3kg BR",
+    "brand": "SUPER PREMIUM DRY",
+    "category": "ONE DRY CAT SMALL BAGS",
+    "packSize": "5",
+    "ean": "7891000481707|2309.10.00|17891000481704|true",
     "imageUrl": null,
     "isNew": true
   }

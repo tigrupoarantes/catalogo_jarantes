@@ -8,6 +8,8 @@ import {
 import BotaoLancamentos from "./BotaoLancamentos";
 import BotaoCalendario from "./BotaoCalendario";
 
+const QUADRIMESTRES = ["Q1", "Q2", "Q3", "Q4"];
+
 interface ProductFiltersProps {
   search: string;
   onSearchChange: (value: string) => void;
@@ -17,6 +19,8 @@ interface ProductFiltersProps {
   onBrandChange: (value: string) => void;
   showNewOnly: boolean;
   onShowNewOnlyChange: (value: boolean) => void;
+  quadrimestre: string;
+  onQuadrimestreChange: (value: string) => void;
   categories: string[];
   brands: string[];
   onClear: () => void;
@@ -29,15 +33,16 @@ interface ProductFiltersProps {
 
 const ProductFilters = ({
   search, onSearchChange, category, onCategoryChange,
-  brand, onBrandChange, showNewOnly, onShowNewOnlyChange, categories, brands, onClear, onExport,
+  brand, onBrandChange, showNewOnly, onShowNewOnlyChange, quadrimestre, onQuadrimestreChange,
+  categories, brands, onClear, onExport,
   activeSeasonalEvent, onSelectSeasonalEvent, isExporting, isDesktop,
 }: ProductFiltersProps) => {
-  const hasFilters = search || category !== "all" || brand !== "all" || activeSeasonalEvent !== null;
+  const hasFilters = search || category !== "all" || brand !== "all" || quadrimestre !== "all" || activeSeasonalEvent !== null;
   const showSeasonalCalendarButton = false; // temporariamente desativado
 
   return (
     <div className="rounded-2xl border border-slate-100/40 p-5 shadow-[0_10px_35px_rgba(0,0,0,0.03)] text-card-foreground bg-white">
-      <div className="grid grid-cols-1 lg:grid-cols-[1.8fr_auto_1.2fr_1.2fr_auto] gap-4 lg:gap-5 items-end">
+      <div className="grid grid-cols-1 lg:grid-cols-[1.8fr_auto_1.2fr_1.2fr_0.8fr_auto] gap-4 lg:gap-5 items-end">
         <div className="space-y-2 w-full">
           <label className="text-sm font-bold text-slate-800 block pl-1">Buscar produtos</label>
           <div className="relative">
@@ -83,6 +88,21 @@ const ProductFilters = ({
               <SelectItem value="all">Todas as subcategorias</SelectItem>
               {categories.map((c) => (
                 <SelectItem key={c} value={c}>{c}</SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
+
+        <div className="space-y-2 w-full">
+          <label className="text-sm font-bold text-slate-800 block pl-1">Quadrimestre</label>
+          <Select value={quadrimestre} onValueChange={onQuadrimestreChange}>
+            <SelectTrigger className="w-full h-11 bg-white border-none rounded-xl px-4 font-bold text-slate-700 shadow-[0_4px_16px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.12)] transition-all duration-300 focus:ring-2 focus:ring-primary select-none">
+              <SelectValue placeholder="Todos" />
+            </SelectTrigger>
+            <SelectContent className="rounded-xl border-slate-100 shadow-lg">
+              <SelectItem value="all">Todos</SelectItem>
+              {QUADRIMESTRES.map((q) => (
+                <SelectItem key={q} value={q}>{q}</SelectItem>
               ))}
             </SelectContent>
           </Select>

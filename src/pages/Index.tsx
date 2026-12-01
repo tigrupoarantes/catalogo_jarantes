@@ -56,6 +56,7 @@ const Index = () => {
   const [category, setCategory] = useState("all");
   const [brand, setBrand] = useState("all");
   const [showNewOnly, setShowNewOnly] = useState(false);
+  const [quadrimestre, setQuadrimestre] = useState("all");
   const [quickFilter, setQuickFilter] = useState<QuickFilterType>("all");
   const [currentPage, setCurrentPage] = useState(1);
   const [isExporting, setIsExporting] = useState(false);
@@ -194,7 +195,8 @@ const Index = () => {
         const matchCategory = category === "all" || p.category === category;
         const matchBrand = brand === "all" || p.brand === brand;
         const matchNewOnly = !showNewOnly || !!p.isNew;
-        
+        const matchQuadrimestre = quadrimestre === "all" || p.quadrimestre === quadrimestre;
+
         let matchQuickFilter = true;
         if (quickFilter === "seca") {
           matchQuickFilter = isSecaProduct(p);
@@ -227,10 +229,10 @@ const Index = () => {
           }
         }
 
-        return matchSearch && matchCategory && matchBrand && matchNewOnly && matchQuickFilter && matchSeasonal;
+        return matchSearch && matchCategory && matchBrand && matchNewOnly && matchQuadrimestre && matchQuickFilter && matchSeasonal;
       })
       .sort((a, b) => a.name.localeCompare(b.name, "pt-BR"));
-  }, [search, category, brand, showNewOnly, products, quickFilter, selectedSeasonalEvent]);
+  }, [search, category, brand, showNewOnly, quadrimestre, products, quickFilter, selectedSeasonalEvent]);
 
   const totalPages = Math.ceil(filtered.length / ITEMS_PER_PAGE);
   const paginatedProducts = filtered.slice(
@@ -248,6 +250,7 @@ const Index = () => {
     setCategory("all");
     setBrand("all");
     setShowNewOnly(false);
+    setQuadrimestre("all");
     setQuickFilter("all");
     setSelectedSeasonalEvent(null);
     setCurrentPage(1);
@@ -344,6 +347,8 @@ const Index = () => {
               onBrandChange={handleBrandChange}
               showNewOnly={showNewOnly}
               onShowNewOnlyChange={setShowNewOnly}
+              quadrimestre={quadrimestre}
+              onQuadrimestreChange={(v) => { setQuadrimestre(v); setCurrentPage(1); }}
               categories={categoriesForBrand}
               brands={allBrands}
               onClear={clearFilters}
